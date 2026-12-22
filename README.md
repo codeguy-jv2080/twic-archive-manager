@@ -8,6 +8,10 @@ This is the advanced/reference guide. New users: start with the separate [Beginn
 
 A standalone Windows desktop app for downloading and extracting The Week in Chess (TWIC) archives. Save different archive locations and issue selections, sync them manually or on a schedule, and optionally combine extracted PGNs into one file.
 
+**[Watch the TWIC Archive Manager demo on YouTube (2:04)](https://youtu.be/KmDcQfYpEMo)** · [View screenshots](#screenshots)
+
+See how to save a setup, sync the latest five issues, extract ZIPs you already have, combine an issue range, and schedule weekly updates.
+
 The interface uses Python and PySide6 (Qt). It does not require a browser, FastAPI server, or localhost connection. The packaged app includes its Python runtime, so a separate Python installation is not needed to use it. Internet access is needed for downloads and, when required by your selection, to identify the newest TWIC issue; settings and archive files stay on your computer or your chosen network drive.
 
 ## Known release limitations (0.1.2)
@@ -31,6 +35,20 @@ The interface uses Python and PySide6 (Qt). It does not require a browser, FastA
 - Prevent simultaneous sync/combine operations from writing to the same archive folder on the same Windows computer.
 - Light / Dark button with a remembered preference; the existing dark theme remains the default.
 - Optional per-user Windows installer, alongside the unchanged portable launch method.
+
+## Screenshots
+
+**Sync the latest five issues · Dark mode**
+
+In this example, issue 1669 is already extracted. Sync downloads and extracts the remaining four issues. The Activity panel shows progress for each file.
+
+![Dark mode showing Sync extracting issue 1672, the fourth of five issues](docs/screenshots/sync.png)
+
+**Combine a specific range · Light mode**
+
+With **Issue range** set to 1669–1673, **Create Combined PGN** combines just those five issues into `twic-all.pgn`. Leave automatic combining unchecked if you only want that range. When enabled, automatic combining after Sync writes **all extracted issues** to the same file.
+
+![Light mode showing the selected range of 1669–1673 and confirmation that five PGNs were combined](docs/screenshots/combine.png)
 
 ## Launch the app
 
